@@ -1,0 +1,17 @@
+node_modules/
+.tmp/
+publish/
+index.html
+design-demos/
+refs/
+verification.json
+product-facts.md
+spec.md
+directions.md
+direction-approved.md
+.env
+.env.*
+!.env.example
+*.log
+Thumbs.db
+.DS_Store

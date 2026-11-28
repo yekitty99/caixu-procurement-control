@@ -1,0 +1,21 @@
+{
+  "name": "procurement-control-preview",
+  "version": "0.1.0",
+  "private": true,
+  "description": "采序：基于 Tabler 的采购中控平台，支持订单查询、供应商与风险展示、CSV 导出及离线浏览。",
+  "scripts": {
+    "start": "node server.cjs",
+    "build": "node build.cjs",
+    "test": "node verify.cjs"
+  },
+  "dependencies": {
+    "@tabler/core": "1.4.0"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
